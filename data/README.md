@@ -1,0 +1,1 @@
+Put the supplied reviews.csv and labels.csv files in this folder. They are not fabricated or bundled because the original CSV files were provided as pasted chat text, not as downloadable file attachments.
